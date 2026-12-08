@@ -1,6 +1,6 @@
 # Hi, I'm Ayush 👋
 
-### 🛡️ SOC Analyst | Blue Team | Security Operations
+### 🛡️ Cybersecurity Analyst | Blue Team | Security Operations
 
 **Security Operations • SIEM • Log Analysis • Threat Detection • Incident Response**
 
