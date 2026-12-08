@@ -12,7 +12,7 @@ Focused on building practical security investigations, analyzing security teleme
 
 ```yaml
 name: Ayush
-role: SOC Analyst | Blue Team Security
+role: Cybersecurity Analyst | Blue Team Security
 focus: Security Operations & Threat Detection
 location: India
 
